@@ -1,6 +1,7 @@
 package src;
 public class Auth {
-    public boolean verifyToken(String token) {
-        return true;
+    // Signature changed! Added forceRefresh parameter
+    public boolean verifyToken(String token, boolean forceRefresh) {
+        return forceRefresh;
     }
 }
