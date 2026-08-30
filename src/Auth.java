@@ -1,6 +1,7 @@
 package src;
 public class Auth {
-    public boolean verifyToken(String token) {
+    // Added a boolean parameter to simulate a method signature contract break
+    public boolean verifyToken(String token, boolean forceRefresh) {
         return true;
     }
 }
